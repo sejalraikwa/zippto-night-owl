@@ -1,0 +1,17 @@
+city,store_id,night_orders,per_night,night_profit_inr
+Hyderabad,SHYD00,1260,22.5,-67813.0
+Gurugram,SGUR01,1340,23.9,-67437.0
+Gurugram,SGUR00,1269,22.7,-67417.0
+Hyderabad,SHYD02,1240,22.1,-67021.0
+Gurugram,SGUR03,1322,23.6,-66292.0
+Hyderabad,SHYD01,1263,22.6,-66070.0
+Gurugram,SGUR02,1308,23.4,-64235.0
+Hyderabad,SHYD03,1298,23.2,-62992.0
+Mumbai,SMUM03,2245,40.1,-26061.0
+Mumbai,SMUM01,2248,40.1,-21990.0
+Mumbai,SMUM00,2169,38.7,-21833.0
+Mumbai,SMUM02,2311,41.3,-14538.0
+Bengaluru,SBEN02,2494,44.5,-6856.0
+Bengaluru,SBEN00,2517,44.9,-5953.0
+Bengaluru,SBEN03,2471,44.1,-5644.0
+Bengaluru,SBEN01,2588,46.2,637.0
