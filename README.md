@@ -2,7 +2,7 @@
 
 **Verdict:** night orders lose ₹21.52 each as run. See `cfo_memo.pdf` and `report.pdf`.
 
-- Dashboard: (https://amityf7zmxmg4efbzw6rsp.streamlit.app/ )
+- Dashboard: (https://zippto-night-owl-uwunnw2nyghv9yxy5n3iny.streamlit.app/) 
 - SQL: `sql/` (cleaning, 12 questions, unit economics)
 - Experiment, scenarios, forecast: `run.py`
 
